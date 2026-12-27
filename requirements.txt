@@ -1,0 +1,5 @@
+pycurl
+tqdm
+cryptography
+beautifulsoup4
+pillow

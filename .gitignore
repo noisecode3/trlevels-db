@@ -1,0 +1,8 @@
+data.json
+file_info.json
+__pycache__
+.mypy_cache
+.venv
+.ruff_cache
+tombll.db
+tombll.db.bak
