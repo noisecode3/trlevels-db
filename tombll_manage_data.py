@@ -8,6 +8,7 @@ import sqlite3
 import sys
 from pathlib import Path
 
+import make_tombll_database
 import scrape_trle
 import tombll_common
 import tombll_create
@@ -27,6 +28,8 @@ def print_info():
     help_text = """
 Usage: python3 tombll_manage_data.py [options]
   Options:
+      make_database create a tombll.db file
+
       -l    List level records
       -a    [lid] Add or Update a level record
       -aj   [File] Add or Update from a json file
@@ -282,6 +285,9 @@ if __name__ == "__main__":
         print_info()
         sys.exit(1)
 
+    # make_database
+    if (sys.argv[1] == "make_database" and number_of_argument == 2):
+        make_tombll_database.run()
     # -l    List level records
     if (sys.argv[1] == "-l" and number_of_argument == 2):
         list_levels()

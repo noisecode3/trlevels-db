@@ -4,5 +4,5 @@ rm -fr .venv
 python3 -m venv .venv
 source .venv/bin/activate
 pip install pycurl types-pycurl \
-    beautifulsoup4 types-beautifulsoup4 pillow types-pillow evdev \
-    debugpy imagehash mypy pylint bandit ruff pydocstyle flake8 pytest
+    beautifulsoup4 types-beautifulsoup4 pillow types-pillow \
+    imagehash debugpy mypy pylint bandit ruff pydocstyle flake8
